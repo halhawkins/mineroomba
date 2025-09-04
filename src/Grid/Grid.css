@@ -1,0 +1,15 @@
+.grid-square {
+    background-color: lightgray;   
+    box-sizing: border-box; 
+    padding: 2px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    width: 24px;
+    height: 24px;
+}
+.hidden-square {
+    border: 1px solid black;
+}
+.revealed {
+    border: 1px solid black;
+}
